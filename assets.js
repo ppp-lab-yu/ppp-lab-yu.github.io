@@ -30,7 +30,7 @@ window.LAB_ASSETS = {
       "title": "Device Applications"
     },
     {
-      "src": "research-06.webp",
+      "src": "research-06-v2.webp",
       "title": "Selected Publications"
     }
   ],
