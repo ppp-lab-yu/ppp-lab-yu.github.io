@@ -201,6 +201,7 @@ window.LAB_ASSETS = {
     }
   ],
   "publications": {
+    "49": "sci-55.webp",
     "48": "sci-07.webp",
     "47": "sci-08.webp",
     "46": "sci-09.webp",
