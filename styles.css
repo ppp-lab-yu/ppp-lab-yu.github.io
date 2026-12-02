@@ -136,3 +136,6 @@ button.photo-open{cursor:zoom-in}
 .publication-authors .publication-author{text-decoration-line:underline;text-underline-offset:.18em;text-decoration-thickness:1px;white-space:nowrap}
 .publication-authors .publication-author--pi{font-weight:700}
 .publication-authors .publication-author--member{font-weight:400}
+
+/* 2026-12-02: 메인 제목 글자 간격 완화 (-0.055em → -0.025em) */
+.hero-copy h1{letter-spacing:-.025em;line-height:1.08}
