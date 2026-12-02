@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#004b93">
+<title>PPP Lab | Yeungnam University</title>
+<meta name="description" content="Polymer Self-Assembly, Porous Materials & Printing Lab. Prof. Keon-Woo Kim, Chemical Engineering, Yeungnam University.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css?v=20261123-new-posts-photo">
+<script defer src="/content.js?v=20261123-manuscript-title"></script><script defer src="/assets.js?v=20261122-birthdays"></script><script defer src="/pages.js?v=20261123-author-emphasis"></script><script defer src="/gallery.js?v=20261122-birthdays"></script><script defer src="/app.js?v=20261123-new-posts-photo"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topline"><span>YEUNGNAM UNIVERSITY · CHEMICAL ENGINEERING</span></div>
+<header class="site-header">
+<a class="identity" href="#home" aria-label="PPP Lab home"><span class="university-mark"><span class="yu-monogram">YU</span><span class="university-name">영남대학교<small>YEUNGNAM UNIVERSITY</small></span></span><span class="identity-divider"></span><span class="lab-wordmark">PPP<span>LAB</span></span></a>
+<nav aria-label="Main navigation" id="main-nav">
+<div class="nav-group"><a href="#professor">Professor</a></div>
+<div class="nav-group"><a href="#research">Research</a></div>
+<div class="nav-group"><a href="#equipment">Equipment</a></div>
+<div class="nav-group"><a href="#members">Members</a></div>
+<div class="nav-group"><a href="#publications">Publications</a></div>
+<div class="nav-group"><a href="#news">Board</a><div class="dropdown"><a href="#news">Notice & News</a><a href="#gallery">Photo gallery</a></div></div>
+</nav>
+<div class="header-tools"><button class="search-toggle" aria-label="Search this site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span>Search</span></button><a class="yu-link" href="https://www.yu.ac.kr" target="_blank" rel="noopener">YEUNGNAM</a><button class="mobile-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button></div>
+</header>
+<main id="main"></main>
+<footer class="site-footer"><div class="footer-top"><a href="#home" class="footer-brand">PPP LAB</a><p>Polymer Self-Assembly,<br>Porous Materials & Printing Lab</p><div class="footer-links"><a href="#professor">Professor</a><a href="#research">Research</a><a href="#equipment">Equipment</a><a href="#members">Members</a><a href="#publications">Publications</a></div></div><div class="footer-bottom"><div><strong>영남대학교 · YEUNGNAM UNIVERSITY</strong><p>Department of Chemical Engineering, Yeungnam University, Republic of Korea<br><a href="tel:+82538102523">053-810-2523</a><span> / </span><a href="mailto:kwkim93@yu.ac.kr">kwkim93@yu.ac.kr</a></p></div><small>© 2026 PPP Lab. All rights reserved.</small></div></footer>
+<dialog id="search-dialog"><div class="dialog-top"><h2>Search PPP Lab</h2><button data-close aria-label="Close search">×</button></div><label class="sr-only" for="site-query">Search people, research and publications</label><input id="site-query" type="search" placeholder="Search people, research, publications…" autocomplete="off"><div id="search-results" aria-live="polite"><p class="muted">Enter a name, research topic, or paper title.</p></div></dialog>
+<dialog id="lightbox"><button data-close aria-label="Close image">×</button><img alt=""><p></p><div class="lightbox-gallery" hidden></div></dialog>
+</body></html>
