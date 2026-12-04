@@ -202,6 +202,7 @@ window.LAB_ASSETS = {
   ],
   "publications": {
     "choi-composites-research-2026": "kci-choi-2026.webp",
+    "kim-lee-jai-2026": "kci-kim-lee-2026.webp",
     "49": "small-2026-dlp-msc-v2.webp",
     "48": "sci-07.webp",
     "47": "sci-08.webp",
